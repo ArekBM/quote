@@ -24,7 +24,7 @@ public class Quote {
     public int getDate() {
         return date;
     }
-
+    //test
     public String getAuthor() {
         return author;
     }
